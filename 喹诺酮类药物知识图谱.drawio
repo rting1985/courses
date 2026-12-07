@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="GIvwVpT1sMJ41tUuJHd8">
-    <mxGraphModel dx="4008" dy="1638" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3477" dy="1268" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#E6FFCC,#121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -33,20 +33,20 @@
         <mxCell id="Gz3_g6yeg8Hs2yeUQTtD-97" edge="1" parent="1" source="vlYtw1FoqYQ6M9WVWadJ-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Gz3_g6yeg8Hs2yeUQTtD-93">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-4" parent="1" style="swimlane;swimlaneCorners=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="二代" vertex="1">
+        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-4" parent="1" style="swimlane;swimlaneCorners=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="二代" vertex="1">
           <mxGeometry height="80" width="110" x="-191" y="248" as="geometry">
             <mxRectangle height="50" width="70" x="290" y="320" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-5" parent="vlYtw1FoqYQ6M9WVWadJ-4" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+1970s&lt;br&gt;+吡哌酸&lt;br&gt;+7-哌嗪" vertex="1">
+        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-5" parent="vlYtw1FoqYQ6M9WVWadJ-4" style="align=left;strokeColor=#d6b656;fillColor=#fff2cc;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+1970s&lt;br&gt;+吡哌酸&lt;br&gt;+7-哌嗪" vertex="1">
           <mxGeometry height="50" width="110" y="30" as="geometry" />
         </mxCell>
-        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-6" parent="1" style="swimlane;swimlaneCorners=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="三代" vertex="1">
+        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-6" parent="1" style="swimlane;swimlaneCorners=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="三代" vertex="1">
           <mxGeometry height="140" width="110" x="-26" y="230" as="geometry">
             <mxRectangle height="50" width="70" x="290" y="320" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-7" parent="vlYtw1FoqYQ6M9WVWadJ-6" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+1980s&lt;br&gt;+诺氟沙星&lt;br&gt;+6-氟&lt;div&gt;+8-氟&lt;/div&gt;&lt;div&gt;+5-氨基&lt;/div&gt;&lt;div&gt;+1/8位成环&lt;/div&gt;&lt;div&gt;1-二氟苯基&lt;/div&gt;" vertex="1">
+        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-7" parent="vlYtw1FoqYQ6M9WVWadJ-6" style="align=left;strokeColor=#d6b656;fillColor=#fff2cc;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+1980s&lt;br&gt;+诺氟沙星&lt;br&gt;+6-氟&lt;div&gt;+8-氟&lt;/div&gt;&lt;div&gt;+5-氨基&lt;/div&gt;&lt;div&gt;+1/8位成环&lt;/div&gt;&lt;div&gt;1-二氟苯基&lt;/div&gt;" vertex="1">
           <mxGeometry height="110" width="110" y="30" as="geometry" />
         </mxCell>
         <mxCell id="vlYtw1FoqYQ6M9WVWadJ-25" parent="1" style="swimlane;swimlaneCorners=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="靶点" vertex="1">
@@ -153,12 +153,12 @@
         <mxCell id="Gz3_g6yeg8Hs2yeUQTtD-99" edge="1" parent="1" source="vlYtw1FoqYQ6M9WVWadJ-8" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="Gz3_g6yeg8Hs2yeUQTtD-95">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-8" parent="1" style="swimlane;swimlaneCorners=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="四代" vertex="1">
+        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-8" parent="1" style="swimlane;swimlaneCorners=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="四代" vertex="1">
           <mxGeometry height="100" width="110" x="139" y="238" as="geometry">
             <mxRectangle height="50" width="70" x="290" y="320" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-9" parent="vlYtw1FoqYQ6M9WVWadJ-8" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+1990s&lt;br&gt;+诺氟沙星&lt;br&gt;+7-取代多样化&lt;div&gt;+8-甲氧基&lt;/div&gt;" vertex="1">
+        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-9" parent="vlYtw1FoqYQ6M9WVWadJ-8" style="align=left;strokeColor=#d6b656;fillColor=#fff2cc;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+1990s&lt;br&gt;+诺氟沙星&lt;br&gt;+7-取代多样化&lt;div&gt;+8-甲氧基&lt;/div&gt;" vertex="1">
           <mxGeometry height="70" width="110" y="30" as="geometry" />
         </mxCell>
         <mxCell id="Gz3_g6yeg8Hs2yeUQTtD-11" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="结合DNA-酶&lt;div&gt;形成三元复合物&lt;/div&gt;" vertex="1">
@@ -185,12 +185,12 @@
             <mxPoint x="225" y="784" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-1" parent="1" style="swimlane;swimlaneCorners=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="一代" vertex="1">
+        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-1" parent="1" style="swimlane;swimlaneCorners=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="一代" vertex="1">
           <mxGeometry height="110" width="110" x="-366" y="235" as="geometry">
             <mxRectangle height="50" width="70" x="290" y="320" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-2" parent="vlYtw1FoqYQ6M9WVWadJ-1" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+1960s&lt;br&gt;+萘啶酸&lt;br&gt;+2-羧基&lt;div&gt;+3-酮基&lt;/div&gt;&lt;div&gt;+1-烷基&lt;/div&gt;" vertex="1">
+        <mxCell id="vlYtw1FoqYQ6M9WVWadJ-2" parent="vlYtw1FoqYQ6M9WVWadJ-1" style="align=left;strokeColor=#d6b656;fillColor=#fff2cc;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+1960s&lt;br&gt;+萘啶酸&lt;br&gt;+2-羧基&lt;div&gt;+3-酮基&lt;/div&gt;&lt;div&gt;+1-烷基&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="110" y="30" as="geometry" />
         </mxCell>
         <mxCell id="Gz3_g6yeg8Hs2yeUQTtD-19" edge="1" parent="1" source="vlYtw1FoqYQ6M9WVWadJ-108" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;" target="vlYtw1FoqYQ6M9WVWadJ-1">
